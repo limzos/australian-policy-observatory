@@ -1,0 +1,146 @@
+{
+  "updated": null,
+  "domains": [
+    "Economy and productivity",
+    "Housing",
+    "Healthcare",
+    "Education",
+    "Immigration",
+    "Taxation and fiscal policy",
+    "Employment",
+    "Social welfare",
+    "Climate and energy",
+    "Infrastructure and transport",
+    "Defence and national security",
+    "Indigenous affairs"
+  ],
+  "policies": [
+    {
+      "id": "P01",
+      "name": "Housing Australia Future Fund",
+      "domain": "Housing",
+      "indicator": "Additional affordable homes",
+      "evidence": []
+    },
+    {
+      "id": "P02",
+      "name": "National Housing Accord Facility",
+      "domain": "Housing",
+      "indicator": "Additional social and affordable homes",
+      "evidence": []
+    },
+    {
+      "id": "P03",
+      "name": "Local Infrastructure Fund",
+      "domain": "Housing",
+      "indicator": "Housing supply enabled",
+      "evidence": []
+    },
+    {
+      "id": "P04",
+      "name": "National Health Reform Agreement",
+      "domain": "Healthcare",
+      "indicator": "Hospital access and waiting times",
+      "evidence": []
+    },
+    {
+      "id": "P05",
+      "name": "Pharmaceutical Benefits Scheme expansion",
+      "domain": "Healthcare",
+      "indicator": "Medicine affordability",
+      "evidence": []
+    },
+    {
+      "id": "P06",
+      "name": "Better and Fairer Schools funding",
+      "domain": "Education",
+      "indicator": "Educational attainment gaps",
+      "evidence": []
+    },
+    {
+      "id": "P07",
+      "name": "National Skills Agreement",
+      "domain": "Education",
+      "indicator": "Skills and employment outcomes",
+      "evidence": []
+    },
+    {
+      "id": "P08",
+      "name": "Skilled migration reforms",
+      "domain": "Immigration",
+      "indicator": "Labour market outcomes",
+      "evidence": []
+    },
+    {
+      "id": "P09",
+      "name": "Personal income tax reforms",
+      "domain": "Taxation and fiscal policy",
+      "indicator": "Real disposable income",
+      "evidence": []
+    },
+    {
+      "id": "P10",
+      "name": "Working Australians Tax Offset",
+      "domain": "Taxation and fiscal policy",
+      "indicator": "Household financial relief",
+      "evidence": []
+    },
+    {
+      "id": "P11",
+      "name": "Regulatory burden reduction",
+      "domain": "Economy and productivity",
+      "indicator": "Business compliance costs",
+      "evidence": []
+    },
+    {
+      "id": "P12",
+      "name": "R&D Tax Incentive reforms",
+      "domain": "Economy and productivity",
+      "indicator": "Additional private R&D",
+      "evidence": []
+    },
+    {
+      "id": "P13",
+      "name": "Domestic gas reservation",
+      "domain": "Climate and energy",
+      "indicator": "Gas prices and availability",
+      "evidence": []
+    },
+    {
+      "id": "P14",
+      "name": "Energy market reforms",
+      "domain": "Climate and energy",
+      "indicator": "Electricity affordability and reliability",
+      "evidence": []
+    },
+    {
+      "id": "P15",
+      "name": "Aged care reforms",
+      "domain": "Healthcare",
+      "indicator": "Access to appropriate care",
+      "evidence": []
+    },
+    {
+      "id": "P16",
+      "name": "National Defence Strategy",
+      "domain": "Defence and national security",
+      "indicator": "Capability delivery",
+      "evidence": []
+    },
+    {
+      "id": "P17",
+      "name": "National infrastructure investment",
+      "domain": "Infrastructure and transport",
+      "indicator": "Transport accessibility",
+      "evidence": []
+    },
+    {
+      "id": "P18",
+      "name": "National Agreement on Social Housing and Homelessness",
+      "domain": "Housing",
+      "indicator": "Housing insecurity",
+      "evidence": []
+    }
+  ],
+  "reports": []
+}
