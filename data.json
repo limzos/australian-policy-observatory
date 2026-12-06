@@ -1,146 +1,87 @@
 {
-  "updated": null,
-  "domains": [
-    "Economy and productivity",
-    "Housing",
-    "Healthcare",
-    "Education",
-    "Immigration",
-    "Taxation and fiscal policy",
-    "Employment",
-    "Social welfare",
-    "Climate and energy",
-    "Infrastructure and transport",
-    "Defence and national security",
-    "Indigenous affairs"
-  ],
-  "policies": [
+  "updated": "2026-12-06",
+  "metrics": [
     {
-      "id": "P01",
-      "name": "Housing Australia Future Fund",
-      "domain": "Housing",
-      "indicator": "Additional affordable homes",
-      "evidence": []
+      "name": "Containers returned",
+      "value": "5.5 million",
+      "type": "Reported cumulative count",
+      "date": "Reported 5 Aug 2026",
+      "source": "https://www.mse.gov.sg/latest-news/oral-reply-to-parliamentary-question-on-bcrs/",
+      "note": "Transition-period figure, not a current total or return rate."
     },
     {
-      "id": "P02",
-      "name": "National Housing Accord Facility",
-      "domain": "Housing",
-      "indicator": "Additional social and affordable homes",
-      "evidence": []
+      "name": "Refundable deposit",
+      "value": "S$0.10",
+      "type": "Scheme design",
+      "date": "From 1 Apr 2026",
+      "source": "https://www.nea.gov.sg/our-services/waste-management/beverage-container-return-scheme"
     },
     {
-      "id": "P03",
-      "name": "Local Infrastructure Fund",
-      "domain": "Housing",
-      "indicator": "Housing supply enabled",
-      "evidence": []
+      "name": "Return points",
+      "value": "2,000",
+      "type": "First-year target",
+      "date": "First year of implementation",
+      "source": "https://www.nea.gov.sg/our-services/waste-management/beverage-container-return-scheme"
     },
     {
-      "id": "P04",
-      "name": "National Health Reform Agreement",
-      "domain": "Healthcare",
-      "indicator": "Hospital access and waiting times",
-      "evidence": []
+      "name": "Material recovery",
+      "value": ">16,000 tonnes/year",
+      "type": "Government projection",
+      "date": "Announced Mar 2026",
+      "source": "https://www.nea.gov.sg/our-services/waste-management/beverage-container-return-scheme"
     },
     {
-      "id": "P05",
-      "name": "Pharmaceutical Benefits Scheme expansion",
-      "domain": "Healthcare",
-      "indicator": "Medicine affordability",
-      "evidence": []
+      "name": "Return rate",
+      "value": null,
+      "type": "Outcome",
+      "note": "Requires eligible containers placed on market and comparable returns."
     },
     {
-      "id": "P06",
-      "name": "Better and Fairer Schools funding",
-      "domain": "Education",
-      "indicator": "Educational attainment gaps",
-      "evidence": []
+      "name": "Additional recycling",
+      "value": null,
+      "type": "Impact",
+      "note": "Requires pre-scheme baseline and counterfactual."
     },
     {
-      "id": "P07",
-      "name": "National Skills Agreement",
-      "domain": "Education",
-      "indicator": "Skills and employment outcomes",
-      "evidence": []
+      "name": "Cost per additional tonne",
+      "value": null,
+      "type": "Efficiency",
+      "note": "Requires total resource costs and additional recovery."
     },
     {
-      "id": "P08",
-      "name": "Skilled migration reforms",
-      "domain": "Immigration",
-      "indicator": "Labour market outcomes",
-      "evidence": []
+      "name": "Machine uptime",
+      "value": null,
+      "type": "Accessibility"
     },
     {
-      "id": "P09",
-      "name": "Personal income tax reforms",
-      "domain": "Taxation and fiscal policy",
-      "indicator": "Real disposable income",
-      "evidence": []
+      "name": "Unredeemed deposits",
+      "value": null,
+      "type": "Consumer impact"
     },
     {
-      "id": "P10",
-      "name": "Working Australians Tax Offset",
-      "domain": "Taxation and fiscal policy",
-      "indicator": "Household financial relief",
-      "evidence": []
-    },
-    {
-      "id": "P11",
-      "name": "Regulatory burden reduction",
-      "domain": "Economy and productivity",
-      "indicator": "Business compliance costs",
-      "evidence": []
-    },
-    {
-      "id": "P12",
-      "name": "R&D Tax Incentive reforms",
-      "domain": "Economy and productivity",
-      "indicator": "Additional private R&D",
-      "evidence": []
-    },
-    {
-      "id": "P13",
-      "name": "Domestic gas reservation",
-      "domain": "Climate and energy",
-      "indicator": "Gas prices and availability",
-      "evidence": []
-    },
-    {
-      "id": "P14",
-      "name": "Energy market reforms",
-      "domain": "Climate and energy",
-      "indicator": "Electricity affordability and reliability",
-      "evidence": []
-    },
-    {
-      "id": "P15",
-      "name": "Aged care reforms",
-      "domain": "Healthcare",
-      "indicator": "Access to appropriate care",
-      "evidence": []
-    },
-    {
-      "id": "P16",
-      "name": "National Defence Strategy",
-      "domain": "Defence and national security",
-      "indicator": "Capability delivery",
-      "evidence": []
-    },
-    {
-      "id": "P17",
-      "name": "National infrastructure investment",
-      "domain": "Infrastructure and transport",
-      "indicator": "Transport accessibility",
-      "evidence": []
-    },
-    {
-      "id": "P18",
-      "name": "National Agreement on Social Housing and Homelessness",
-      "domain": "Housing",
-      "indicator": "Housing insecurity",
-      "evidence": []
+      "name": "Producer compliance costs",
+      "value": null,
+      "type": "Business impact"
     }
   ],
-  "reports": []
+  "reports": [
+    {
+      "date": "2026-12-06",
+      "summary": "Initial evidence register. MSE reported full implementation from 1 October 2026 in its 3 November parliamentary reply. Latest return count verified in this initial search is the August parliamentary disclosure; more recent figures may exist. No causal impact estimate established.",
+      "sources": [
+        {
+          "title": "MSE parliamentary reply, 3 Nov 2026",
+          "url": "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-recycling-of-non-bcrs-containers/"
+        },
+        {
+          "title": "MSE parliamentary reply, 5 Aug 2026",
+          "url": "https://www.mse.gov.sg/latest-news/oral-reply-to-parliamentary-question-on-bcrs/"
+        },
+        {
+          "title": "NEA scheme design",
+          "url": "https://www.nea.gov.sg/our-services/waste-management/beverage-container-return-scheme"
+        }
+      ]
+    }
+  ]
 }
